@@ -1,0 +1,59 @@
+#increment{
+  background-color:blue;
+  border-color: white solid 2px;
+    border-radius: 10%;
+  color: white
+  
+  
+}
+#decrement{
+  background-color:red;
+  border-color: black solid 2px;
+    border-radius: 10%;
+  
+  
+}
+#save{
+background-color:black;
+  border-color: black solid 2px;
+    border-radius: 10%;
+  color: white
+ 
+  
+}
+#header{
+  display: block;
+  text-align: center;
+  
+  text-align: center;
+  margin-top: 10px
+  
+}
+#save{
+background-color:black;
+  border-color: black solid 2px;
+    border-radius: 10%;
+  color: white
+ 
+  
+}
+#clearContent{
+  display: block;
+  text-align: center;
+  
+  text-align: center;
+  
+}
+#welcome{
+  
+}
+.container{
+  display: grid;
+ 
+  justify-content: center;
+  height: 50vh;
+  align-items: center;
+}
+#history{
+text-align: center
+}
